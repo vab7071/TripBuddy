@@ -133,3 +133,6 @@ SIMPLE_JWT = {
     "ROTATE_REFRESH_TOKENS": True,
     "AUTH_HEADER_TYPES": ("Bearer",),
 }
+
+# ------------------------------------------------------------- Custom user
+AUTH_USER_MODEL = "users.User"
