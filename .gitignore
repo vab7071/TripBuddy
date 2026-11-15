@@ -1,0 +1,33 @@
+# ---------- Secrets (NEVER commit) ----------
+.env
+*.env
+!.env.example
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------- Django ----------
+backend/media/
+backend/staticfiles/
+*.log
+db.sqlite3
+
+# ---------- Node / React ----------
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# ---------- macOS ----------
+.DS_Store
+
+# ---------- Editors ----------
+.vscode/
+.idea/
