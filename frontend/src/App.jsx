@@ -3,6 +3,8 @@ import Layout from './components/Layout'
 import ProtectedRoute from './components/ProtectedRoute'
 import Home from './pages/Home'
 import Placeholder from './pages/Placeholder'
+import Login from './pages/Login'
+import Register from './pages/Register'
 
 const guarded = (title) => (
   <ProtectedRoute><Placeholder title={title} /></ProtectedRoute>
@@ -14,8 +16,8 @@ export default function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/search" element={<Placeholder title="Find a ride" />} />
-        <Route path="/login" element={<Placeholder title="Log in" />} />
-        <Route path="/register" element={<Placeholder title="Sign up" />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
         <Route path="/publish" element={guarded('Offer a ride')} />
         <Route path="/bookings" element={guarded('My bookings')} />
         <Route path="/driver" element={guarded('Driver dashboard')} />
