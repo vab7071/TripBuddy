@@ -201,3 +201,13 @@ a:hover { text-decoration: underline; }
 .section-title { margin: 32px 0 14px; }
 .form-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
 @media (min-width: 720px) { .form-grid { grid-template-columns: 1fr 1fr; } .form-grid .full { grid-column: 1 / -1; } }
+
+/* ============ Part 6 additions ============ */
+.stat-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 8px; }
+.stat { text-align: center; }
+.stat strong { display: block; font-size: 2rem; color: var(--teal-700); line-height: 1.1; }
+.stat span { color: var(--muted); font-size: .9rem; }
+.avatar-lg { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; background: var(--teal-600); color: var(--white); display: grid; place-items: center; font-size: 2rem; font-weight: 700; }
+.star-input { display: flex; gap: 6px; }
+.star-input button { background: none; border: 0; font-size: 2rem; cursor: pointer; color: var(--line); padding: 0; line-height: 1; }
+.star-input button.on { color: var(--orange-500); }

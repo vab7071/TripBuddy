@@ -3,7 +3,9 @@ import Layout from './components/Layout'
 import ProtectedRoute from './components/ProtectedRoute'
 import Home from './pages/Home'
 import Placeholder from './pages/Placeholder'
+import Dashboard from './pages/Dashboard'
 import DriverDashboard from './pages/DriverDashboard'
+import Profile from './pages/Profile'
 import Login from './pages/Login'
 import MyBookings from './pages/MyBookings'
 import PublishRide from './pages/PublishRide'
@@ -27,8 +29,8 @@ export default function App() {
         <Route path="/publish" element={<ProtectedRoute><PublishRide /></ProtectedRoute>} />
         <Route path="/bookings" element={<ProtectedRoute><MyBookings /></ProtectedRoute>} />
         <Route path="/driver" element={<ProtectedRoute><DriverDashboard /></ProtectedRoute>} />
-        <Route path="/dashboard" element={guarded('Passenger dashboard')} />
-        <Route path="/profile" element={guarded('My profile')} />
+        <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
+        <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
         <Route path="*" element={<Placeholder title="Page not found" />} />
       </Route>
     </Routes>
